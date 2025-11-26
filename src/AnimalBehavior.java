@@ -1,0 +1,4 @@
+interface AnimalBehavior {
+    void sleep();
+}
+
